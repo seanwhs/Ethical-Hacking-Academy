@@ -5,3 +5,7 @@ test-results/
 playwright-report/
 *.log
 .DS_Store
+
+# sample logs used by tests and the CLI
+!app/tests/fixtures/*.log
+!app/samples/*.log
