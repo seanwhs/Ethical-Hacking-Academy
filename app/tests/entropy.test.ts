@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { charsetPool, entropyBits, patternWarning, verdict, crackTimeLabel } from "../src/lib/entropy";
+import { charsetPool, entropyBits, patternWarning, verdict, crackTimeLabel, crackTimeLabelWithRate, audit } from "../src/lib/entropy";
 
 describe("charsetPool", () => {
   it("detects alphabet pools", () => {
@@ -55,5 +55,27 @@ describe("crackTimeLabel", () => {
     expect(crackTimeLabel(62)).toContain("days");
     expect(crackTimeLabel(90)).toContain("years");
     expect(crackTimeLabel(200)).toContain("beyond geological time");
+  });
+});
+
+describe("audit", () => {
+  it("combines length, pool, bits, verdict, crack time and warning", () => {
+    const r = audit("password");
+    expect(r.length).toBe(8);
+    expect(r.pool).toBe(26);
+    expect(r.bits).toBeCloseTo(8 * Math.log2(26), 5);
+    expect(r.verdict.label).toBe("moderate");
+    expect(r.crackTime).toContain("single GPU class");
+    expect(r.warning).toBe("dictionary word");
+  });
+});
+
+describe("crack time rates and large bands", () => {
+  it("names a custom guess rate", () => {
+    expect(crackTimeLabelWithRate(40, 1e3)).toContain("1e+3 guesses/s");
+  });
+  it("uses million and billion years", () => {
+    expect(crackTimeLabel(85)).toContain("million years");
+    expect(crackTimeLabel(95)).toContain("billion years");
   });
 });
