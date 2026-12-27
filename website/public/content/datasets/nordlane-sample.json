@@ -1,0 +1,6 @@
+{ "version": 1, "fictional": true, "company": "Nordlane Pte Ltd (fictional)", "collected": "2026-11-30",
+  "dns": { "mx": ["mail.nordlane.sg"], "txt": ["v=spf1 include:_spf.provider.com include:_spf.marketingtool.sg -all", "v=DMARC1; p=none"],
+           "subdomains_ct": ["www","vpn","mail","staging","legacy-erp","promo"] },
+  "archive_2019_staff_page": { "email_format": "first.last@nordlane.sg", "staff": ["alice.tan","david.koh","priya.nair"] },
+  "social": { "linkedin_post": "migration from on-prem ERP (2024)", "job_posting": "frontend engineer (React, AWS)" },
+  "out_of_scope": ["legacy-erp.nordlane.sg (third-party hosted)"] }

@@ -1,0 +1,6 @@
+{ "version": 1, "fictional": true, "events": [
+  { "ts": "09:02:11", "stage": "delivery", "event": "email attachment sandbox miss", "detail": "invoice_macro.docm from spoofed vendor" },
+  { "ts": "09:07:40", "stage": "exploitation", "event": "winword spawns powershell", "detail": "-enc payload, LOLBin pattern" },
+  { "ts": "09:09:02", "stage": "persistence", "event": "scheduled task created", "detail": "UpdateCheck daily, SYSTEM" },
+  { "ts": "09:12:55", "stage": "credential-access", "event": "lsass read attempt", "detail": "rundll32 comsvcs.dll MiniDump" },
+  { "ts": "09:15:20", "stage": "lateral-movement", "event": "SMB session to FS-01", "detail": "admin share copy" } ] }

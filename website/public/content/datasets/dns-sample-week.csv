@@ -1,0 +1,10 @@
+day,domain,queries,entropy_note
+mon,cdn.assets-nordlane.sg,41230,low-entropy labels, known provider ASN
+mon,mail.nordlane.sg,902,normal mail flow
+tue,zx9f2p.tinytrack.biz,184,high-entropy subdomain, new domain
+tue,zk2v8q.tinytrack.biz,171,high-entropy subdomain, new domain
+wed,vault.updates-firm.com,12,low volume, vendor update check
+thu,q7w4kd.tinytrack.biz,205,high-entropy subdomain
+fri,t1m9xc.tinytrack.biz,198,high-entropy subdomain
+sat,api.partner-sg.com,540,known integration
+sun,beacon.quiet-host.net,96,moderate entropy, unknown registrar

@@ -1,0 +1,287 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "main-book",
+      "title": "Main Book",
+      "docs": [
+        {
+          "id": "main-book/ch-01",
+          "path": "main-book/ch-01.md",
+          "title": "Chapter 1: The Ethical Hacking Mindset",
+          "kind": "book",
+          "order": 0
+        },
+        {
+          "id": "main-book/ch-02",
+          "path": "main-book/ch-02.md",
+          "title": "Chapter 2: Cryptographic Foundations",
+          "kind": "book",
+          "order": 1
+        },
+        {
+          "id": "main-book/ch-03",
+          "path": "main-book/ch-03.md",
+          "title": "Chapter 3: Footprinting and Reconnaissance",
+          "kind": "book",
+          "order": 2
+        },
+        {
+          "id": "main-book/ch-04",
+          "path": "main-book/ch-04.md",
+          "title": "Chapter 4: Network Scanning and Enumeration",
+          "kind": "book",
+          "order": 3
+        },
+        {
+          "id": "main-book/ch-05",
+          "path": "main-book/ch-05.md",
+          "title": "Chapter 5: Vulnerability Analysis",
+          "kind": "book",
+          "order": 4
+        },
+        {
+          "id": "main-book/ch-06",
+          "path": "main-book/ch-06.md",
+          "title": "Chapter 6: System Hacking and Malware Threats",
+          "kind": "book",
+          "order": 5
+        },
+        {
+          "id": "main-book/ch-07",
+          "path": "main-book/ch-07.md",
+          "title": "Chapter 7: Sniffing and Session Hijacking",
+          "kind": "book",
+          "order": 6
+        },
+        {
+          "id": "main-book/ch-08",
+          "path": "main-book/ch-08.md",
+          "title": "Chapter 8: Social Engineering and Denial of Service",
+          "kind": "book",
+          "order": 7
+        },
+        {
+          "id": "main-book/ch-09",
+          "path": "main-book/ch-09.md",
+          "title": "Chapter 9: Web Application Security and SQL Injection",
+          "kind": "book",
+          "order": 8
+        },
+        {
+          "id": "main-book/ch-10",
+          "path": "main-book/ch-10.md",
+          "title": "Chapter 10: Wireless, Mobile, and IoT/OT Security",
+          "kind": "book",
+          "order": 9
+        },
+        {
+          "id": "main-book/ch-11",
+          "path": "main-book/ch-11.md",
+          "title": "Chapter 11: Cloud Security, IDS/Firewalls, and Defense Evasion Detection",
+          "kind": "book",
+          "order": 10
+        },
+        {
+          "id": "main-book/ch-12",
+          "path": "main-book/ch-12.md",
+          "title": "Chapter 12: Reporting, Capstone Assessment, and Professional Practice",
+          "kind": "book",
+          "order": 11
+        },
+        {
+          "id": "main-book/front-matter",
+          "path": "main-book/front-matter.md",
+          "title": "About This Book",
+          "kind": "front",
+          "order": 12
+        }
+      ]
+    },
+    {
+      "id": "workbook",
+      "title": "Companion Workbook",
+      "docs": [
+        {
+          "id": "workbook/wb-answers",
+          "path": "workbook/wb-answers.md",
+          "title": "Answer Keys",
+          "kind": "lab",
+          "order": 0
+        },
+        {
+          "id": "workbook/wb-front",
+          "path": "workbook/wb-front.md",
+          "title": "About This Workbook",
+          "kind": "lab",
+          "order": 1
+        },
+        {
+          "id": "workbook/wb-labs",
+          "path": "workbook/wb-labs.md",
+          "title": "Labs 1–6: Foundations, Discovery, and Threat Vectors I",
+          "kind": "lab",
+          "order": 2
+        }
+      ]
+    },
+    {
+      "id": "tutorials",
+      "title": "Tutorial Series",
+      "docs": [
+        {
+          "id": "tutorials/part-00-introduction",
+          "path": "tutorials/part-00-introduction.md",
+          "title": "Part 0 — Introduction: What We Are Building",
+          "kind": "tutorial",
+          "order": 0
+        },
+        {
+          "id": "tutorials/part-01-project-scaffold",
+          "path": "tutorials/part-01-project-scaffold.md",
+          "title": "Part 1 — Project Scaffold",
+          "kind": "tutorial",
+          "order": 1
+        },
+        {
+          "id": "tutorials/part-02-hash-lab",
+          "path": "tutorials/part-02-hash-lab.md",
+          "title": "Part 2 — The Hash Lab",
+          "kind": "tutorial",
+          "order": 2
+        },
+        {
+          "id": "tutorials/part-03-entropy-auditor",
+          "path": "tutorials/part-03-entropy-auditor.md",
+          "title": "Part 3 — The Entropy Auditor",
+          "kind": "tutorial",
+          "order": 3
+        },
+        {
+          "id": "tutorials/part-04-cipher-playground",
+          "path": "tutorials/part-04-cipher-playground.md",
+          "title": "Part 4 — The Cipher Playground",
+          "kind": "tutorial",
+          "order": 4
+        },
+        {
+          "id": "tutorials/part-05-subnet-calculator",
+          "path": "tutorials/part-05-subnet-calculator.md",
+          "title": "Part 5 — The Subnet Calculator",
+          "kind": "tutorial",
+          "order": 5
+        },
+        {
+          "id": "tutorials/part-06-log-analyzer",
+          "path": "tutorials/part-06-log-analyzer.md",
+          "title": "Part 6 — The Log Analyzer",
+          "kind": "tutorial",
+          "order": 6
+        },
+        {
+          "id": "tutorials/part-07-input-hardening",
+          "path": "tutorials/part-07-input-hardening.md",
+          "title": "Part 7 — Input Hardening and the CLI",
+          "kind": "tutorial",
+          "order": 7
+        },
+        {
+          "id": "tutorials/part-08-tests-ci",
+          "path": "tutorials/part-08-tests-ci.md",
+          "title": "Part 8 — The Test Suite and CI Gate",
+          "kind": "tutorial",
+          "order": 8
+        },
+        {
+          "id": "tutorials/part-09-packaging-embed",
+          "path": "tutorials/part-09-packaging-embed.md",
+          "title": "Part 9 — Packaging and Embedding",
+          "kind": "tutorial",
+          "order": 9
+        }
+      ]
+    },
+    {
+      "id": "guides",
+      "title": "Trainer & Student Guides",
+      "docs": [
+        {
+          "id": "guides/student-guide",
+          "path": "guides/student-guide.md",
+          "title": "Student Guide — Ethical Hacking Academy",
+          "kind": "guide",
+          "order": 0
+        },
+        {
+          "id": "guides/trainer-guide",
+          "path": "guides/trainer-guide.md",
+          "title": "Trainer Guide — Ethical Hacking Academy",
+          "kind": "guide",
+          "order": 1
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Main Book (PDF)",
+      "path": "content/downloads/main-book.pdf",
+      "note": "The full 12-chapter book, ~92 pages",
+      "size": "2.4 MB"
+    },
+    {
+      "name": "Companion Workbook (PDF)",
+      "path": "content/downloads/companion-workbook.pdf",
+      "note": "12 labs, worksheets, debugging challenges, answer keys",
+      "size": "0.3 MB"
+    },
+    {
+      "name": "Main Book (DOCX)",
+      "path": "content/downloads/main-book.docx",
+      "note": "Word source of the main book",
+      "size": "1.6 MB"
+    },
+    {
+      "name": "Companion Workbook (DOCX)",
+      "path": "content/downloads/companion-workbook.docx",
+      "note": "Word source of the workbook",
+      "size": "0.0 MB"
+    },
+    {
+      "name": "Trainer Guide (PDF)",
+      "path": "content/downloads/trainer-guide.pdf",
+      "note": "Timetable, demos, misconception clinic, troubleshooting matrix",
+      "size": "0.2 MB"
+    },
+    {
+      "name": "Student Guide (PDF)",
+      "path": "content/downloads/student-guide.pdf",
+      "note": "Prep checklist, weekly flow, checkpoints, glossary, action plan",
+      "size": "0.2 MB"
+    },
+    {
+      "name": "Trainer Guide (DOCX)",
+      "path": "content/downloads/trainer-guide.docx",
+      "note": "Word source of the trainer guide",
+      "size": "0.0 MB"
+    },
+    {
+      "name": "Student Guide (DOCX)",
+      "path": "content/downloads/student-guide.docx",
+      "note": "Word source of the student guide",
+      "size": "0.0 MB"
+    },
+    {
+      "name": "Slide Deck (PPTX)",
+      "path": "content/downloads/slide-deck.pptx",
+      "note": "24 slides with full speaker notes and lab cues",
+      "size": "0.8 MB"
+    },
+    {
+      "name": "Slide Deck (PDF)",
+      "path": "content/downloads/slide-deck.pdf",
+      "note": "Printable deck",
+      "size": "0.7 MB"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* License: MIT — Ethical Hacking Academy portal (shadcn-style theme tokens).
+ * Warm academic theme: paper background, teal primary, orange accent. */
+@layer base {
+  :root {
+    --background: 45 40% 96%;
+    --foreground: 168 25% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 168 25% 13%;
+    --primary: 173 71% 31%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 25% 90%;
+    --secondary-foreground: 168 25% 16%;
+    --accent: 14 100% 61%;
+    --accent-foreground: 0 0% 100%;
+    --muted: 45 20% 90%;
+    --muted-foreground: 168 8% 38%;
+    --border: 45 15% 84%;
+    --input: 45 15% 84%;
+    --ring: 173 71% 31%;
+    --radius: 0.6rem;
+  }
+
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground antialiased; font-family: ui-sans-serif, system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+  code, pre { font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+}
+
+@layer components {
+  .md-body { @apply leading-relaxed; }
+  .md-body h1 { @apply mt-10 mb-4 text-2xl font-bold text-primary scroll-mt-24; }
+  .md-body h2 { @apply mt-8 mb-3 text-xl font-bold text-primary scroll-mt-24; }
+  .md-body h3 { @apply mt-6 mb-2 text-lg font-semibold text-primary; }
+  .md-body h4 { @apply mt-5 mb-2 text-base font-semibold; }
+  .md-body p { @apply my-3 text-[15px] leading-7 text-foreground/90; }
+  .md-body ul { @apply my-3 list-disc space-y-1 pl-6 text-[15px] text-foreground/90; }
+  .md-body ol { @apply my-3 list-decimal space-y-1 pl-6 text-[15px] text-foreground/90; }
+  .md-body a { @apply text-primary underline decoration-primary/40 underline-offset-2; }
+  .md-body blockquote { @apply my-3 border-l-4 border-primary/40 bg-secondary/60 px-4 py-2 text-[15px] italic; }
+  .md-body img { @apply mx-auto my-4 max-w-full h-auto rounded-lg border border-border bg-card p-1; }
+  .md-body figure figcaption { @apply mt-1 mb-4 text-center text-xs italic text-muted-foreground; }
+  .md-body code:not(pre code) { @apply rounded bg-secondary px-1.5 py-0.5 text-[13px] text-primary; }
+  .md-body pre { @apply my-4 overflow-x-auto rounded-lg bg-[#10201d] p-4 text-[13px] leading-6 text-[#d7e7e3]; }
+  .md-body table { @apply my-4 w-full border-collapse overflow-hidden rounded-lg text-sm; }
+  .md-body th { @apply border border-border bg-primary px-3 py-2 text-left font-semibold text-primary-foreground; }
+  .md-body td { @apply border border-border px-3 py-2 align-top; }
+  .callout { @apply my-5 rounded-lg border-l-4 bg-card p-4 shadow-sm; }
+  .callout p { @apply my-2 text-[14px] leading-6 text-foreground/90; }
+  .callout-label { @apply mb-1 text-xs font-bold tracking-wider; }
+}
+
+/* tiny syntax highlighter palette (lib/highlight.ts) */
+.tok-kw { color: #7ee0d2; }
+.tok-str { color: #ffb37e; }
+.tok-com { color: #6f8f8a; font-style: italic; }
+.tok-num { color: #ffd479; }
+.tok-fn { color: #a9d7ff; }
+
+@media print {
+  header nav, footer, .no-print { display: none !important; }
+  .md-body { font-size: 12pt; }
+  body { background: white; }
+}

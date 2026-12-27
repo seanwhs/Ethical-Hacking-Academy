@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "project": "Ethical Hacking Academy (Draft Edition)",
+  "notes": "All figures and cartoons below are ORIGINAL illustrations created for this project with matplotlib (FOSS, Python Software Foundation License) as flat vector-style diagrams; no third-party artwork is embedded. Third-party SOFTWARE dependencies (code) are listed in THIRD_PARTY_NOTICES.md at the repository root, not here.",
+  "media": [
+    { "file": "figures/fig-cia-triad.png", "title": "The CIA triad with non-repudiation at the core", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-hacker-types.png", "title": "Attacker taxonomy by authorization", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-methodology.png", "title": "Five-phase assessment methodology", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-sym-vs-asym.png", "title": "Symmetric vs asymmetric encryption", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-tls-handshake.png", "title": "TLS 1.3 handshake steps", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-osint-sources.png", "title": "Passive footprinting sources", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-scan-types.png", "title": "Four scan types and stack responses", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-vuln-priority.png", "title": "Triage by severity (illustrative sample data)", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration with synthetic sample data (matplotlib), 2026" },
+    { "file": "figures/fig-kill-chain-defense.png", "title": "Cyber Kill Chain mapped to controls", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib); concept after Hutchins, Cloppert & Amin (2011), cited in text", "attribution": "Kill Chain concept: E. M. Hutchins, M. J. Cloppert, R. M. Amin, 'Intelligence-Driven Computer Network Defense' (2011)" },
+    { "file": "figures/fig-password-entropy.png", "title": "Entropy by length and alphabet (computed)", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original chart, computed from L x log2(N) (matplotlib), 2026" },
+    { "file": "figures/fig-owasp-sample.png", "title": "Qualitative risk matrix (illustrative sample scoring)", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration with synthetic sample data (matplotlib), 2026; category labels after the OWASP Top 10 (CC BY-SA 4.0), cited in text", "attribution": "OWASP Top 10 category names: OWASP Foundation, CC BY-SA 4.0" },
+    { "file": "figures/fig-wifi-bands.png", "title": "Wi-Fi band comparison", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-shared-responsibility.png", "title": "Cloud shared responsibility matrix", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-defense-in-depth.png", "title": "Defense in depth as nested layers", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/fig-engagement-flow.png", "title": "Engagement flow from RoE to retest", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original illustration (matplotlib), 2026" },
+    { "file": "figures/cartoon-gate.png", "title": "Cartoon: no document, no testing", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original cartoon (matplotlib), 2026" },
+    { "file": "figures/cartoon-phish.png", "title": "Cartoon: the weakest endpoint is a curious human", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original cartoon (matplotlib), 2026" },
+    { "file": "figures/cartoon-sieve.png", "title": "Cartoon: a firewall is a sieve", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original cartoon (matplotlib), 2026" },
+    { "file": "figures/cartoon-report-bot.png", "title": "Cartoon: the report gets things fixed", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "original cartoon (matplotlib), 2026" },
+    { "file": "fonts/", "title": "Web fonts (loaded from Google Fonts at runtime)", "license": "SIL OFL 1.1", "origin": "Archivo, Inter, IBM Plex Mono — Google Fonts; loaded via CDN link, not redistributed in this repository", "attribution": "Archivo by Omnibus-Type, Inter by Rasmus Andersson, IBM Plex Mono by IBM — all SIL Open Font License 1.1" },
+    { "file": "icons", "title": "lucide-react icon set", "license": "ISC", "origin": "Lucide (https://lucide.dev), ISC license — bundled as an npm dependency" },
+    { "file": "datasets/*", "title": "Sample datasets (nordlane profile, EDR events, DNS week, cloud config, phish specimens, log fixture)", "author": "Ethical Hacking Academy project", "license": "CC BY-SA 4.0", "origin": "synthetic teaching data generated for this project; all names, IPs, and events are fictional" }
+  ]
+}

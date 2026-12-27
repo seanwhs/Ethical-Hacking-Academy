@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SecurityLab Console — Ethical Hacking Academy</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <h1>SecurityLab Console</h1>
+        <p>FOSS client-side labs · Ethical Hacking Academy · MIT · education only — run it on data you own</p>
+      </div>
+      <div id="sandbox-banner" class="sandbox-banner" style="display:none">
+        Running in client-side sandbox mode — state will not persist after reload.
+      </div>
+    </header>
+
+    <main>
+      <section class="module" id="module-hash">
+        <h2>1 · Hash Lab</h2>
+        <p>SHA-256 (WebCrypto) and MD5 (pure TS, deprecated — for education). Determinism, fingerprint lengths, avalanche.</p>
+        <label>Text <input id="hash-input" type="text" placeholder="abc" /></label>
+        <button id="hash-run">Hash</button>
+        <pre id="hash-sha256">—</pre>
+        <pre id="hash-md5">—</pre>
+        <pre id="hash-avalanche">—</pre>
+      </section>
+
+      <section class="module" id="module-entropy">
+        <h2>2 · Entropy Auditor</h2>
+        <p>Bits = L × log₂(N), conservative verdict bands, human-pattern warnings. Nothing you type leaves the page.</p>
+        <label>Password <input id="entropy-input" type="text" placeholder="try P@ssw0rd1 vs tide-cellar-vendor-mint" /></label>
+        <button id="entropy-run">Audit</button>
+        <pre id="entropy-bits">—</pre>
+        <pre id="entropy-verdict">—</pre>
+        <pre id="entropy-warning">—</pre>
+      </section>
+
+      <section class="module" id="module-cipher">
+        <h2>3 · Cipher Playground</h2>
+        <p>Caesar, Vigenère, repeated-key XOR — Kerckhoffs' principle by hand: the algorithm is public, the key is everything.</p>
+        <label>Cipher
+          <select id="cipher-kind">
+            <option value="caesar">Caesar</option>
+            <option value="vigenere">Vigenère</option>
+            <option value="xor">XOR (hex)</option>
+          </select>
+        </label>
+        <label>Text <input id="cipher-input" type="text" placeholder="ATTACKATDAWN" /></label>
+        <label>Key <input id="cipher-key" type="text" placeholder="LEMON" /></label>
+        <label>Shift <input id="cipher-shift" type="number" value="3" min="-1000" max="1000" /></label>
+        <label class="check"><input id="cipher-decode" type="checkbox" /> decode</label>
+        <button id="cipher-run">Apply</button>
+        <pre id="cipher-output">—</pre>
+      </section>
+
+      <section class="module" id="module-subnet">
+        <h2>4 · Subnet Calculator</h2>
+        <p>IPv4/CIDR math — network, broadcast, usable hosts, wildcard mask. RFC 3021 /31 aware. Parsing never throws.</p>
+        <label>CIDR <input id="subnet-input" type="text" placeholder="10.0.5.20/24" /></label>
+        <label>Probe IP <input id="subnet-probe" type="text" placeholder="10.0.5.66 (optional)" /></label>
+        <button id="subnet-run">Compute</button>
+        <pre id="subnet-output">—</pre>
+      </section>
+
+      <section class="module" id="module-log">
+        <h2>5 · Log Analyzer</h2>
+        <p>Paste auth.log lines: typed parsing with counted skips, then sliding-window brute-force detection. Threshold × window, honestly.</p>
+        <textarea id="log-input" rows="7" placeholder="Jan 12 03:14:22 host sshd[2891]: Failed password for root from 203.0.113.66 port 51234 ssh2"></textarea>
+        <div class="row">
+          <label>Threshold <input id="log-threshold" type="number" value="5" min="1" max="10000" /></label>
+          <label>Window (s) <input id="log-window" type="number" value="120" min="1" max="86400" /></label>
+        </div>
+        <button id="log-run">Analyze</button>
+        <pre id="log-output">—</pre>
+      </section>
+    </main>
+
+    <footer>
+      <span>Ethical Hacking Academy · Draft Edition · MIT license · v1.0.0</span>
+    </footer>
+    <script type="module" src="./src/web/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+/* License: MIT — Ethical Hacking Academy / SecurityLab Console */
+:root {
+  --teal: #15857a;
+  --teal-deep: #0e5b54;
+  --orange: #ff6a3b;
+  --paper: #f8f5ee;
+  --ink: #21302d;
+  --ink-soft: #5a6b68;
+  --line: #d8e2df;
+  --mono: "IBM Plex Mono", ui-monospace, "Courier New", monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.5;
+}
+.app-header {
+  background: var(--teal-deep);
+  color: #fff;
+  padding: 16px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  align-items: center;
+}
+.app-header h1 { margin: 0; font-size: clamp(1.2rem, 3vw, 1.6rem); }
+.app-header p { margin: 4px 0 0; font-size: 0.85rem; opacity: 0.85; max-width: 60ch; }
+.sandbox-banner {
+  background: var(--orange);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 420px;
+}
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 12px;
+  display: grid;
+  gap: 14px;
+}
+.module {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.module h2 { margin: 0 0 4px; font-size: 1.05rem; color: var(--teal-deep); }
+.module p { margin: 0 0 10px; font-size: 0.85rem; color: var(--ink-soft); }
+label { display: block; font-size: 0.85rem; margin: 8px 0; }
+label.check { display: flex; align-items: center; gap: 6px; }
+input[type="text"], input[type="number"], select, textarea {
+  width: 100%;
+  margin-top: 4px;
+  padding: 7px 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  background: #fffdf8;
+}
+.row { display: flex; gap: 10px; }
+.row label { flex: 1; }
+button {
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+button:hover { background: var(--teal-deep); }
+pre {
+  margin: 8px 0 0;
+  padding: 9px 10px;
+  background: #10201d;
+  color: #d7e7e3;
+  border-radius: 8px;
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  white-space: pre-wrap;
+  word-break: break-all;
+  min-height: 1.2em;
+}
+footer {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  padding: 14px;
+}
+@media (max-width: 640px) {
+  .row { flex-direction: column; }
+  .sandbox-banner { max-width: none; }
+}

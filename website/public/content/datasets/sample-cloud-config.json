@@ -1,0 +1,6 @@
+{ "version": 1, "fictional": true, "findings": [
+  { "id": "s3-public", "service": "object-storage", "severity": "critical", "detail": "bucket 'nordlane-backups' allows public READ", "fix": "block public access + bucket policy" },
+  { "id": "iam-wildcard", "service": "iam", "severity": "high", "detail": "role 'etl-runner': Action:* on Resource:*", "fix": "scope to required actions and resources" },
+  { "id": "sg-ssh-open", "service": "network", "severity": "high", "detail": "security group allows 0.0.0.0/0 tcp/22", "fix": "bastion or SSM Session Manager only" },
+  { "id": "audit-unmonitored", "service": "logging", "severity": "medium", "detail": "audit trail enabled, no alerting sink", "fix": "ship to SIEM with gap alerts" },
+  { "id": "backup-no-immutability", "service": "backup", "severity": "medium", "detail": "backup vault without object-lock", "fix": "immutability + off-domain identity" } ] }
