@@ -8,7 +8,7 @@ import { Badge } from "@/components/ui/badge";
 
 // License: MIT — Ethical Hacking Academy portal.
 export default function Reader() {
-  const { docId = "" } = useParams();
+  const { "*": docId = "" } = useParams();
   const [state, setState] = useState<{ doc?: LoadedDoc; error?: string }>({});
   const [neighbors, setNeighbors] = useState<{ prev?: { id: string; title: string }; next?: { id: string; title: string } }>({});
 

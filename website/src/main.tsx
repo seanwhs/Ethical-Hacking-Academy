@@ -38,7 +38,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/library" element={<Library />} />
-          <Route path="/read/:docId" element={<Reader />} />
+          <Route path="/read/*" element={<Reader />} />
           <Route path="/downloads" element={<Downloads />} />
           <Route path="/live-demo" element={<LiveDemo />} />
           <Route
